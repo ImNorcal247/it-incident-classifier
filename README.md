@@ -34,3 +34,13 @@ Paste or type any IT incident description and the classifier returns:
 ## Setup
 
 1. Clone the repo
+
+---
+
+## About
+
+Built as part of an AI Engineering learning plan. This project 
+demonstrates practical application of LLM APIs, prompt engineering, 
+and structured output parsing in an enterprise IT operations context.
+
+**Author:** Nick Waller — [LinkedIn](https://linkedin.com/in/nickpwaller)

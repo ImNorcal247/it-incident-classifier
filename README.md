@@ -90,7 +90,8 @@ is never hardcoded in the script.
 **Windows (PowerShell) — temporary (current session only):**
 $env:ANTHROPIC_API_KEY="your-key-here"
 
-**Windows — permanent (survives restarts):**
+**Windows — permanent (survives restarts): Run that in PowerShell, replacing your-key-here with your actual key.**
+[System.Environment]::SetEnvironmentVariable("ANTHROPIC_API_KEY","your-key-here","User")
 Then close and reopen PowerShell for it to take effect.
 
 **Mac/Linux — temporary:**
